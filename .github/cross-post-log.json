@@ -1288,5 +1288,12 @@
     "timestamp": "2026-12-03T08:38:06Z",
     "url": "https://dev.to/alphashark/why-is-chrome-slower-than-firefox-2lmb",
     "id": "5174048"
+  },
+  {
+    "slug": "chrome-screen-capture-api",
+    "platform": "devto",
+    "timestamp": "2026-12-04T15:38:56Z",
+    "url": "https://dev.to/alphashark/chrome-screen-capture-api-guide-277o",
+    "id": "5184923"
   }
 ]
